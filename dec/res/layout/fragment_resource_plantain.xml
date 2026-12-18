@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="true">
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="0.08" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/llPlantainResource" android:background="@drawable/layout_card_green" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="8.0dip" android:layout_weight="0.84" android:paddingLeft="24.0dip" android:paddingTop="26.0dip" android:paddingRight="24.0dip" android:paddingBottom="26.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="?attr/colorOnPrimaryContainer" android:letterSpacing="0.08" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="БАЛАНС" />
+            <TextView android:textSize="40.0sp" android:textStyle="bold" android:textColor="?attr/colorOnPrimaryContainer" android:letterSpacing="-0.03" android:gravity="center" android:id="@id/tvResource" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+            <TextView android:textSize="13.0sp" android:textColor="?attr/colorOnPrimaryContainer" android:gravity="center" android:id="@id/tvDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:alpha="0.78" />
+        </LinearLayout>
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="0.08" />
+    </LinearLayout>
+</FrameLayout>

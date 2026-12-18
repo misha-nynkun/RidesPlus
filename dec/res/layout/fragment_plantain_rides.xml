@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/llTransfer" android:background="@drawable/layout_card_primary" android:paddingLeft="18.0dip" android:paddingTop="16.0dip" android:paddingRight="14.0dip" android:paddingBottom="16.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip">
+        <androidx.cardview.widget.CardView android:layout_width="48.0dip" android:layout_height="48.0dip" app:cardBackgroundColor="?attr/colorPrimary" app:cardCornerRadius="16.0dip" app:cardElevation="0.0dip">
+            <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:padding="12.0dip" android:src="@drawable/ic_bus" android:scaleType="centerInside" app:tint="?attr/colorOnPrimary" />
+        </androidx.cardview.widget.CardView>
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="12.0sp" android:textColor="?attr/colorOnPrimaryContainer" android:letterSpacing="0.04" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="СЛЕДУЮЩАЯ ПОЕЗДКА" />
+            <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="?attr/colorOnPrimaryContainer" android:id="@id/tvTransferNextRideCost" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="?attr/colorOnPrimaryContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="в течение 60 минут · наземный" android:alpha="0.78" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="72.0dip" android:layout_height="72.0dip">
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="?attr/colorOnPrimaryContainer" android:gravity="center" android:id="@id/tvTransferCountdown" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="59:59" />
+            <ProgressBar android:id="@id/progressTransfer" android:background="@drawable/circle_shape_small" android:layout_width="fill_parent" android:layout_height="fill_parent" android:max="3600" android:progress="0" android:indeterminate="false" android:progressDrawable="@drawable/circular_progress_bar_small" style="?android:progressBarStyleHorizontal" />
+        </FrameLayout>
+        <TextView android:textSize="16.0sp" android:textColor="?attr/colorOnPrimaryContainer" android:gravity="center_vertical" android:id="@id/tvTransferCount" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/layout_card_surface" android:paddingLeft="18.0dip" android:paddingTop="16.0dip" android:paddingRight="18.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/ic_bus" android:scaleType="centerInside" app:tint="?attr/colorPrimary" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textColor="?attr/colorOnSurfaceVariant" android:id="@id/tvBusDetales" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="12.0sp" android:textColor="?attr/colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="@string/remaining_bus_trips_title" />
+        </LinearLayout>
+        <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="?attr/colorOnSurface" android:gravity="center_vertical" android:id="@id/tvRemainingBusTrips" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" />
+    </LinearLayout>
+    <Space android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/layout_card_surface" android:paddingLeft="18.0dip" android:paddingTop="16.0dip" android:paddingRight="18.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/ic_metro" android:scaleType="centerInside" app:tint="?attr/colorPrimary" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textColor="?attr/colorOnSurfaceVariant" android:id="@id/tvMetroDetales" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="12.0sp" android:textColor="?attr/colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="@string/remaining_metro_trips_title" />
+        </LinearLayout>
+        <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="?attr/colorOnSurface" android:gravity="center_vertical" android:id="@id/tvRemainingMetroTrips" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" />
+    </LinearLayout>
+</LinearLayout>

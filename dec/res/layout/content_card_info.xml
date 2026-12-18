@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:paddingBottom="28.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fragmentResource" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="20.0dip" android:paddingTop="10.0dip" android:paddingRight="20.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:onClick="onRenameCardClick">
+        <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="?attr/colorOnSurface" android:letterSpacing="-0.02" android:gravity="center" android:id="@id/tvCardName" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Space android:layout_width="8.0dip" android:layout_height="fill_parent" />
+        <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/ic_edit" android:scaleType="centerInside" app:tint="?attr/colorOnSurfaceVariant" />
+    </LinearLayout>
+    <com.google.android.material.tabs.TabLayout android:id="@id/tabLayout" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="4.0dip" app:tabBackground="@drawable/rides_tab_background" app:tabGravity="fill" app:tabIndicatorHeight="0.0dip" app:tabMode="fixed" app:tabRippleColor="@android:color/transparent" app:tabSelectedTextColor="?attr/colorOnPrimaryContainer" app:tabTextAppearance="@style/TextAppearance.Material3.TitleSmall" app:tabTextColor="?attr/colorOnSurfaceVariant" />
+    <com.danielecampogiani.underlinepageindicator.UnderlinePageIndicator android:id="@id/indicator" android:layout_width="fill_parent" android:layout_height="1.0dip" android:visibility="invisible" />
+    <org.suchacharmthing.rides.WrapContentHeightViewPager android:id="@id/pagerInfo" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</androidx.appcompat.widget.LinearLayoutCompat>

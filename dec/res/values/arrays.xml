@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sortEntryArray">
+        <item>name</item>
+        <item>date</item>
+        <item>nameReverse</item>
+        <item>dateReverse</item>
+    </string-array>
+    <string-array name="sortListArray">
+        <item>По названию</item>
+        <item>По дате обновления</item>
+        <item>По названию (обратный порядок)</item>
+        <item>По дате (обратный порядок)</item>
+    </string-array>
+    <string-array name="themeEntryArray">
+        <item>light</item>
+        <item>dark</item>
+        <item>default</item>
+    </string-array>
+    <string-array name="themeListArray">
+        <item>Светлая</item>
+        <item>Темная</item>
+        <item>По режиму энергосбережения</item>
+    </string-array>
+</resources>

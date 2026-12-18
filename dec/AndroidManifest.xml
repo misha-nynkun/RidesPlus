@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="ru.ridesplus.app" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-feature android:name="android.hardware.nfc" android:required="false"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <permission android:name="ru.ridesplus.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="ru.ridesplus.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="org.suchacharmthing.rides.DarkThemeApplication" android:resizeableActivity="true" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/AppTheme.NoActionBar">
+        <receiver android:enabled="true" android:exported="true" android:name="org.suchacharmthing.rides.AlarmReceiver"/>
+        <receiver android:enabled="true" android:exported="true" android:name="org.suchacharmthing.rides.BootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <category android:name="android.intent.category.HOME"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="org.suchacharmthing.rides.TimerReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:label="@string/title_activity_settings" android:launchMode="singleTop" android:name="org.suchacharmthing.rides.Settings2Activity" android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:label="@string/title_activity_settings" android:launchMode="singleTop" android:name="org.suchacharmthing.rides.SettingsActivity" android:theme="@style/AppTheme.NoActionBar">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value=".MainActivity"/>
+        </activity>
+        <activity android:label="@string/title_activity_fares" android:launchMode="singleTop" android:name="org.suchacharmthing.rides.FaresActivity" android:theme="@style/AppTheme.NoActionBar">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value=".MainActivity"/>
+        </activity>
+        <activity android:exported="false" android:label="@string/info_title" android:launchMode="singleTop" android:name="org.suchacharmthing.rides.InfoActivity" android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:exported="false" android:label="@string/appearance_title" android:launchMode="singleTop" android:name="org.suchacharmthing.rides.AppearanceActivity" android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="org.suchacharmthing.rides.BackgroundReadingActivity" android:noHistory="true" android:permission="android.permission.DISPATCH_NFC_MESSAGE">
+            <intent-filter>
+                <action android:name="android.nfc.action.TECH_DISCOVERED"/>
+            </intent-filter>
+            <meta-data android:name="android.nfc.action.TECH_DISCOVERED" android:resource="@xml/nfc_tech_filter"/>
+        </activity>
+        <activity android:label="@string/title_activity_reading" android:launchMode="singleTop" android:name="org.suchacharmthing.rides.ReadingActivity" android:noHistory="true" android:theme="@style/AppTheme.Reading"/>
+        <activity android:label="@string/app_name" android:launchMode="singleTop" android:name="org.suchacharmthing.rides.CardActivity" android:theme="@style/AppTheme.NoActionBar">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value=".MainActivity"/>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="org.suchacharmthing.rides.MainActivity" android:theme="@style/AppTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="ru.ridesplus.app.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+        </provider>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <meta-data android:name="com.android.dynamic.apk.fused.modules" android:value="base"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_STANDALONE_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="8"/>
+    </application>
+</manifest>

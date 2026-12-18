@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="12.0dip" android:paddingTop="12.0dip" android:paddingRight="12.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="true">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/llPlantainResource" android:background="@drawable/layout_card_primary" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="0.58" android:paddingLeft="24.0dip" android:paddingTop="28.0dip" android:paddingRight="24.0dip" android:paddingBottom="28.0dip">
+            <TextView android:textSize="32.0sp" android:textStyle="bold" android:textColor="?attr/colorOnPrimaryContainer" android:id="@id/tvResource" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="13.0sp" android:textColor="?attr/colorOnPrimaryContainer" android:id="@id/tvDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:alpha="0.8" />
+        </LinearLayout>
+        <Space android:layout_width="10.0dip" android:layout_height="fill_parent" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/layout_card_secondary" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="0.38" android:paddingLeft="16.0dip" android:paddingTop="28.0dip" android:paddingRight="16.0dip" android:paddingBottom="28.0dip">
+            <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="?attr/colorOnSecondaryContainer" android:id="@id/tvTroykaResource" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="11.0sp" android:textColor="?attr/colorOnSecondaryContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="Тройка" android:alpha="0.8" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

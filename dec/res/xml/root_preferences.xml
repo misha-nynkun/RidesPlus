@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory app:title="@string/settings_app_header">
+        <Preference app:icon="@drawable/ic_palette" app:key="appearance" app:summary="@string/appearance_summary" app:title="@string/appearance_title" />
+        <SwitchPreferenceCompat app:defaultValue="true" app:icon="@drawable/ic_nfc" app:key="background" app:summaryOff="@string/background_summary_off" app:summaryOn="@string/background_summary_on" app:title="@string/background_title" />
+        <Preference app:icon="@drawable/ic_sort" app:key="sortType" app:summary="По названию" app:title="@string/sort_title" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="@string/settings_bsk_header">
+        <SwitchPreferenceCompat app:defaultValue="true" app:icon="@drawable/ic_notification" app:key="autoNotification" app:summaryOff="@string/notification_summary_off" app:summaryOn="@string/notification_summary_on" app:title="@string/notification_title" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="@string/settings_about_header">
+        <Preference app:icon="@drawable/ic_info_outline_24dp" app:key="info" app:summary="@string/info_summary" app:title="@string/info_title" />
+    </PreferenceCategory>
+</PreferenceScreen>

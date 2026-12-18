@@ -1,0 +1,6 @@
+build/
+dec/build/
+*.apk
+*.idsig
+*.zip
+.gradle/

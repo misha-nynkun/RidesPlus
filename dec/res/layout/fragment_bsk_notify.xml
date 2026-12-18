@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/layout_card_primary" android:paddingLeft="18.0dip" android:paddingTop="16.0dip" android:paddingRight="18.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/ic_alarm" android:scaleType="centerInside" app:tint="?attr/colorOnPrimaryContainer" />
+        <TextView android:textSize="15.0sp" android:textColor="?attr/colorOnPrimaryContainer" android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:text="@string/notify_day_prefix" />
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?attr/colorOnPrimaryContainer" android:gravity="start|center" android:id="@id/tvNotifyDay" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/notify_day_placeholder" />
+        <TextView android:textSize="15.0sp" android:textColor="?attr/colorOnPrimaryContainer" android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/notify_time_prefix" />
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?attr/colorOnPrimaryContainer" android:gravity="start|center" android:id="@id/tvNotifyTime" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/notify_time_placeholder" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center_vertical" android:id="@id/switchNotify" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <Space android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/layout_card_surface" android:paddingLeft="18.0dip" android:paddingTop="16.0dip" android:paddingRight="18.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/ic_calendar" android:scaleType="centerInside" app:tint="?attr/colorPrimary" />
+        <TextView android:textSize="15.0sp" android:textColor="?attr/colorOnSurface" android:gravity="start|center" android:id="@id/tvExpireDate" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="14.0dip" />
+    </LinearLayout>
+    <Space android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/llBskNextDate" android:background="@drawable/layout_card_surface" android:paddingLeft="18.0dip" android:paddingTop="16.0dip" android:paddingRight="18.0dip" android:paddingBottom="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/ic_calendar" android:scaleType="centerInside" app:tint="?attr/colorPrimary" />
+        <TextView android:textSize="15.0sp" android:textColor="?attr/colorOnSurface" android:gravity="start|center" android:id="@id/tvNextDate" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="14.0dip" />
+    </LinearLayout>
+</LinearLayout>
