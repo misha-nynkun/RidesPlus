@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Сборка Rides 3.0.0 из apktool-проекта.
+# Сборка Rides + 3.0.0 (ru.ridesplus.app) из apktool-проекта.
 # Требуются: JDK 17, Android SDK (platform + build-tools), apktool.jar и baksmali.jar.
 # Пути можно переопределить переменными APKTOOL, BAKSMALI, ANDROID_HOME, JAVA_HOME.
 set -euo pipefail
@@ -57,14 +57,14 @@ cp -a build/smali-new/. dec/smali/
 "$JAVA_HOME/bin/java" -jar "$APKTOOL" b dec -o build/app-unsigned.apk
 "$BUILD_TOOLS/zipalign" -f 4 build/app-unsigned.apk build/app-aligned.apk
 
-KEYSTORE="${KEYSTORE:-$ROOT/../rides-release.keystore}"
+KEYSTORE="${KEYSTORE:-$ROOT/../ridesplus-release.keystore}"
 if [[ -f "$KEYSTORE" ]]; then
   PATH="$JAVA_HOME/bin:$PATH" "$BUILD_TOOLS/apksigner" sign \
-    --ks "$KEYSTORE" --ks-pass pass:rides2026 --key-pass pass:rides2026 \
-    --ks-key-alias rides --out build/Rides_3.0.0_2026.apk build/app-aligned.apk
+    --ks "$KEYSTORE" --ks-pass pass:ridesplus2026 --key-pass pass:ridesplus2026 \
+    --ks-key-alias ridesplus --out build/RidesPlus_3.0.0.apk build/app-aligned.apk
 else
-  cp build/app-aligned.apk build/Rides_3.0.0_2026.apk
+  cp build/app-aligned.apk build/RidesPlus_3.0.0.apk
   echo "Keystore не найден — APK собран без подписи." >&2
 fi
 
-sha256sum build/Rides_3.0.0_2026.apk
+sha256sum build/RidesPlus_3.0.0.apk
