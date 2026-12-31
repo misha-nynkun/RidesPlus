@@ -1,4 +1,2 @@
-# Язык репозитория: Kotlin
 *.kt linguist-language=Kotlin
 *.kts linguist-language=Kotlin
-app/src/main/res/** linguist-generated=true
