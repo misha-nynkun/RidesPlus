@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/readingRoot" android:background="?attr/colorSurface" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@+id/readingContent" android:gravity="center" android:orientation="vertical" android:paddingLeft="32.0dip" android:paddingTop="16.0dip" android:paddingRight="32.0dip" android:paddingBottom="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:layout_width="236.0dip" android:layout_height="236.0dip">
+            <ru.ridesplusplus.app.ui.ReadingPulseView android:id="@+id/readingPulse" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <androidx.cardview.widget.CardView android:layout_width="132.0dip" android:layout_height="132.0dip" android:layout_gravity="center" app:cardBackgroundColor="?attr/colorPrimaryContainer" app:cardCornerRadius="66.0dip" app:cardElevation="0.0dip">
+                <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@+id/readingIcon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:padding="34.0dip" android:src="@drawable/ic_nfc" android:scaleType="fitCenter" app:tint="?attr/colorOnPrimaryContainer" />
+                    <ImageView android:id="@+id/readingCheck" android:layout_width="72.0dip" android:layout_height="72.0dip" android:layout_gravity="center" android:src="@drawable/ic_rides_check" android:scaleType="centerInside" android:visibility="gone" app:tint="?attr/colorOnPrimaryContainer" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+        <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="?attr/colorOnSurface" android:letterSpacing="-0.02" android:gravity="center" android:id="@+id/readingTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/reading_title" />
+        <TextView android:textSize="15.0sp" android:textColor="?attr/colorOnSurfaceVariant" android:gravity="center" android:lineSpacingExtra="3.0dip" android:id="@+id/readingSubtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/reading_subtitle" />
+        <ProgressBar android:id="@+id/readingProgress" android:indeterminate="true" android:layout_width="160.0dip" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:indeterminateTint="?attr/colorPrimary" style="?android:attr/progressBarStyleHorizontal" />
+        <TextView android:id="@+id/readingHint" android:textSize="12.0sp" android:textColor="?attr/colorOnSurfaceVariant" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/reading_hint" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
